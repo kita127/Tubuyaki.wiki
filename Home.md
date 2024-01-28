@@ -15,7 +15,7 @@
 
 ## Design
 
-- DB
+- [DataBase](https://github.com/kita127/tubuyaki/wiki/DataBase)
 - ディレクトリ構成
 - Test
 
