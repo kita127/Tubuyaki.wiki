@@ -30,6 +30,16 @@
   - Eloquent
   - Mock
 
+```mermaid
+graph TD;
+    A(アプリケーション)<-->|Entity| B(インタフェース);
+    subgraph リポジトリ;
+    B---C(Eloquent);
+    B---D(Mock)
+    end;
+    C---E[(データベース)]
+```
+
 ### ポリシー
 
 - ビジネスロジックとリポジトリ層はEntiryでやりとりする
