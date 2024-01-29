@@ -12,6 +12,8 @@
 - Laravel
 - Vue.js
 - MySQL
+- Apache
+- Docker
 
 ## Design
 
