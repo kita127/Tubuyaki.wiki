@@ -1,4 +1,4 @@
-## ディレクトリ構成
+# ディレクトリ構成
 
 EntitiesやRepositoriesの詳細については[[DataBase]]を参照。
 
