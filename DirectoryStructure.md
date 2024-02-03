@@ -3,6 +3,9 @@
 EntitiesやRepositoriesの詳細については[[DataBase]]を参照。
 
 - app
+    - Http
+        - Request
+            - バリデーションをするFormRequestを置く
     - Services
         - AnyFunction
             - AnyFunctionService.php
