@@ -20,3 +20,6 @@ EntitiesやRepositoriesの詳細については[[DataBase]]を参照。
     - Entities
         - User.php
         - Article.php
+- tests
+    - lib
+        - テストで使う共通ライブラリ
