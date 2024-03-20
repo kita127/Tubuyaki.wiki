@@ -6,6 +6,8 @@ EntitiesやRepositoriesの詳細については[[DataBase]]を参照。
   - Http
     - Request
       - バリデーションをするFormRequestを置く
+    - Responses
+      - レスポンスデータの構造を示すクラスを置く
   - Services
     - AnyFunction
       - AnyFunctionService.php
